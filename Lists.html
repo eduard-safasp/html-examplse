@@ -1,0 +1,81 @@
+<head>
+    <style>
+        ul.hor {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: beige;
+        }
+        li.hor {
+            float: left;
+            display: block;
+            color: black;
+            text-align: center;
+            padding: 16px;
+
+        }
+    </style>
+
+</head>
+<body>
+    <!-- Comentari-->
+
+    <p><b>Llista NO ordenada:</b></p>
+    <ul>
+        <li>Primer ítem</li>
+        <li>Segon ítem</li>
+    </ul>
+
+    <p><b>Llista ordenada:</b></p>
+    <ol>
+        <li>Primer ítem</li>
+        <li>Segon ítem</li>
+    </ol>
+
+    <p><b>Llista de descripció:</b></p>
+    <dl>
+        <dt>UL</dt>
+        <dd>Llista desordenada</dd>
+        <dd>Unordered List</dd>
+        <dt>OL</dt>
+        <dd>Llista ordenada</dd>
+        <dd>Ordered list</dd>
+    </dl>
+
+    <p><b>Llista niuada</b></p>
+    <ol>
+        <li>Primer ítem
+            <ul>
+                <li>Primer subítem</li>
+                <li>Segon subítem</li>
+            </ul>
+        </li>
+        <li>Segon ítem</li>
+    </ol>
+
+    <p><b>Llista horitzontal</b></p>
+    <ul class="hor">
+        <li class="hor">Ítem 1</li>
+        <li class="hor">Ítem 2</li>
+    </ul>
+    
+    <p><b>Altres tipus de llistes ordenades</b></p>
+    <ol type="i">
+        <li>a: lletres minúscula</li>
+        <li>A: lletres majuscula</li>
+        <li>i: romana</li>
+        <li>I: romana</li>
+        <li>1 (default)</li>
+    </ol>
+    <ul style="list-style-type: '\1F44D';">
+        <li>custom</li>
+        <li>square</li>
+        <li>circle</li>
+        <li>disc</li>
+        <li>...</li>
+    </ul>
+
+   
+
+</body>
